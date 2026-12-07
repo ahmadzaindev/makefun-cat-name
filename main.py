@@ -29,6 +29,11 @@ CANDIDATES = [
     "only wants love when we are already late.",
     "We call him Tax, because he takes a small cut of every meal "
     "and cannot be negotiated with.",
+    "Her name is Deadline, because she only appears at midnight, "
+    "sits on the exact page I need, and leaves at dawn.",
+    "His name is Landlord, because he inspects every room at 6 "
+    "a.m., disapproves of the furniture, and collects rent in "
+    "head scratches.",
 ]
 
 # Name plus reason, in the entrant's own words.
@@ -41,7 +46,8 @@ SPECIFIC = ("delivery box", "router", "keyboard", "flour tin", "3 a.m.",
 GENERIC_NAME = ("wi-fi", "biscuit", "patch", "fluffy", "whiskers")
 # Punch endings: the whole line lands in five seconds.
 PUNCH = ("sit in it.", "guests arrive.", "he leaves.", "kneading the air.",
-         "nine minutes.", "the sofa.", "already late.", "negotiated with.")
+         "nine minutes.", "the sofa.", "already late.", "negotiated with.",
+         "leaves at dawn.", "head scratches.")
 
 
 def score(text):
